@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "mcp-security-scan"
+version = "0.1.0"
+description = "Audit MCP servers against the OWASP MCP Top 10"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+mcp-scan = "src.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
